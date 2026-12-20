@@ -1,6 +1,6 @@
 # Sanmarkiosko 🎓🛒
 
-Sanmarkiosko es el mercado oficial diseñado por y para estudiantes de la Universidad Nacional Mayor de San Marcos (UNMSM). Esta plataforma facilita el intercambio, compra y venta de productos y servicios dentro de la comunidad universitaria de forma segura y eficiente.
+Sanmarkiosko es un mercado hecho por y para estudiantes de la Universidad Nacional Mayor de San Marcos (UNMSM). Es un proyecto estudiantil, no oficial. Esta plataforma facilita el intercambio, compra y venta de productos y servicios dentro de la comunidad universitaria de forma segura y eficiente.
 
 ## 🚀 Características Principales
 
@@ -31,7 +31,7 @@ Sigue estos pasos para ejecutar el proyecto localmente en tu máquina.
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/sanmarkiosko.git
+   git clone https://github.com/lightbluedev05/sanmarkiosko.git
    cd sanmarkiosko
    ```
 

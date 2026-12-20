@@ -93,7 +93,7 @@ function HomeContent() {
                 Hola, estudiante 👋
               </h1>
               <p className="max-w-md text-base font-medium opacity-90 sm:text-lg text-primary-foreground/100">
-                Bienvenido al mercado oficial de San Marcos. ¿Qué necesitas hoy para tus clases?
+                Bienvenido al mercado estudiantil de San Marcos. ¿Qué necesitas hoy para tus clases?
               </p>
             </div>
             <Button

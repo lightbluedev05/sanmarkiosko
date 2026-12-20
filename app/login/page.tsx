@@ -210,7 +210,7 @@ export default function LoginPage() {
         </div>
         <h1 className="text-3xl font-black tracking-tight text-primary">Sanmarkiosko</h1>
         <p className="text-sm font-bold text-muted-foreground max-w-xs">
-          El mercado oficial de compra, venta e intercambio para la comunidad sanmarquina 🎓
+          Un mercado de compra, venta e intercambio para la comunidad sanmarquina 🎓
         </p>
       </div>
 
